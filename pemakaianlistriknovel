@@ -1,0 +1,44 @@
+import java.util.Scanner;
+public class pemakaianlistriknovel {
+    public static void main(String[] args) {
+        Scanner yaa = new Scanner (System.in);
+        System.out.println("Program penghitung pemakaian listrik sederhana");
+        int pemakaian, tariflistrik, ppj, totalbayar;
+        String nama = "Bpk Asisten";
+        System.out.println("Masukkan Nama :" +nama );
+        String kelurahan = "Java";
+        System.out.println("Kelurahan :" +kelurahan);
+
+        int x=8000;
+        System.out.println("Masukkan posisi awal Kwh Meter :" +x);
+        int y=9000;
+        System.out.println("Masukkan posisi akhir Kwh Meter :" +y);
+        int z=140 ;
+        System.out.println("Masukkan biaya beban saat ini :" +z);
+        int n=10 ;
+        System.out.println("Masukkan PPJ (dalam persen) :" +n);
+
+    //perhitungan
+        pemakaian = y - x;
+        tariflistrik = z*1000;
+        ppj = tariflistrik * 10/100;
+        totalbayar = ppj + tariflistrik;
+
+    //tampilan struk
+        System.out.println("===============PLN Java===============");
+        String bapak = "Bpk Asisten";
+        System.out.println("Nama : "+bapak);
+        String daerah ="Java";
+        System.out.println("Kelurahan :" +daerah);
+        System.out.println("Pemakaian bulan ini :" +pemakaian+ " Kwh Meter");
+        System.out.println("Tarif Listrik : Rp"+tariflistrik+"-,");
+        System.out.println("PPJ 10% : Rp"+ppj+"-,");
+        System.out.println("Total Bayar : Rp"+totalbayar+"-,");
+        System.out.println("=======================================");
+    }
+
+
+
+
+        
+    }
